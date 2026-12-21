@@ -64,8 +64,6 @@ C · C++ · CUDA · PYTHON · BASH · LINUX · ARCH · NEOVIM · TMUX · DOCKER 
 <div align="center">
 
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [Part 2 final — Railway Reservation System (Team E15)](https://github.com/ThouSyntaxTerror/SE_MiniProject_Railway_Reservation/releases/tag/part2-final) in [ThouSyntaxTerror/SE_MiniProject_Railway_Reservation](https://github.com/ThouSyntaxTerror/SE_MiniProject_Railway_Reservation)<br>
-2. ❗️ Opened issue [#32](https://github.com/ThouSyntaxTerror/SE_MiniProject_Railway_Reservation/issues/32) in [ThouSyntaxTerror/SE_MiniProject_Railway_Reservation](https://github.com/ThouSyntaxTerror/SE_MiniProject_Railway_Reservation)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
